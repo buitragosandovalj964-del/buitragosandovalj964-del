@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=180&section=header&text=Full%20Stack%20Developer&fontColor=e6edf3&fontSize=40&fontAlignY=38&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Python%20%C2%B7%20JavaScript&descColor=8b949e&descSize=16&descAlignY=60" alt="Cabecera" width="100%" />
 
+<h1>Jhoan Sebastián Buitrago Sandoval</h1>
+
+<p>Bucaramanga, Santander, Colombia</p>
+
 <a href="https://github.com/buitragosandovalj964-del">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=C9D1D9&center=true&vCenter=true&width=520&lines=Construyo+aplicaciones+web+de+punta+a+punta;APIs+REST+con+Java+%2B+Spring+Boot;Automatizaci%C3%B3n+de+procesos+con+n8n;C%C3%B3digo+limpio%2C+mantenible+y+escalable" alt="Frase animada" />
 </a>
@@ -12,7 +16,7 @@
 
 ## Sobre mí
 
-Desarrollador Full Stack enfocado en crear software sólido y bien estructurado: desde la API y la base de datos hasta la interfaz. Me interesa el código limpio, la separación de responsabilidades y automatizar todo lo que se pueda.
+Full Stack Developer de 18 años, estudiante de desarrollo de software en **Campusland** y aprendiz corporativo de desarrollo en **ESSA**. Me enfoco en crear software sólido y bien estructurado, desde la API y la base de datos hasta la interfaz, con código limpio, separación de responsabilidades y automatización de todo lo que se pueda.
 
 - Backend con **Java / Spring Boot** y **Python**
 - Frontend con **JavaScript**
@@ -58,28 +62,38 @@ Desarrollador Full Stack enfocado en crear software sólido y bien estructurado:
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/buitragosandovalj964-del/Kicks3D">Kicks3D</a></h3>
-      <p>Configurador 3D interactivo de productos (e-commerce 3D). Aplicación web Full Stack que permite personalizar un producto en tiempo real: colores, materiales y texturas con animaciones.</p>
+      <p>Configurador interactivo 3D de productos (e-commerce 3D Full Stack): permite personalizar un producto en tiempo real cambiando colores, materiales y texturas.</p>
       <p><img src="https://img.shields.io/badge/Full_Stack-24292f?style=flat-square" /> <img src="https://img.shields.io/badge/3D-24292f?style=flat-square" /> <img src="https://img.shields.io/badge/E--commerce-24292f?style=flat-square" /></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/buitragosandovalj964-del/Sistema_Colegio_Little_Horizons">Sistema Colegio Little Horizons</a></h3>
-      <p>Sistema de gestión para una institución educativa, desarrollado en Java con enfoque en organización por capas y manejo de datos.</p>
-      <p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white" /></p>
+      <p>Sistema ERP/académico para una institución educativa, desarrollado con Java, Spring Boot, MySQL y Docker.</p>
+      <p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-24292f?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/buitragosandovalj964-del/DirectoryStaff">DirectoryStaff</a></h3>
-      <p>Directorio de personal: gestión y consulta de información de empleados, construido en Java.</p>
+      <p>Aplicación en Java para la gestión de contactos y directorio de personal.</p>
       <p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/buitragosandovalj964-del/Portafolio-campus-c3">Portafolio Campus C3</a></h3>
-      <p>Portafolio web personal con HTML y CSS, presentando mi trabajo y formación.</p>
-      <p><img src="https://img.shields.io/badge/HTML-24292f?style=flat-square&logo=html5&logoColor=white" /></p>
+      <p>Portafolio web frontend desarrollado con HTML5, CSS3 y JavaScript.</p>
+      <p><img src="https://img.shields.io/badge/HTML5-24292f?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-24292f?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white" /></p>
     </td>
   </tr>
 </table>
+
+---
+
+## Contacto
+
+<div align="center">
+
+[![Correo](https://img.shields.io/badge/Correo-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:buitragosandovalj964@gmail.com)
+
+</div>
 
 ---
 
