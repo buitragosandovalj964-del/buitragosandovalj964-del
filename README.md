@@ -59,30 +59,49 @@ Full Stack Developer de 18 años, estudiante de desarrollo de software en **Camp
 ## Proyectos destacados
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/buitragosandovalj964-del/Kicks3D">Kicks3D</a></h3>
-      <p>Configurador interactivo 3D de productos (e-commerce 3D Full Stack): permite personalizar un producto en tiempo real cambiando colores, materiales y texturas.</p>
-      <p><img src="https://img.shields.io/badge/Full_Stack-24292f?style=flat-square" /> <img src="https://img.shields.io/badge/3D-24292f?style=flat-square" /> <img src="https://img.shields.io/badge/E--commerce-24292f?style=flat-square" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/buitragosandovalj964-del/Sistema_Colegio_Little_Horizons">Sistema Colegio Little Horizons</a></h3>
-      <p>Sistema ERP/académico para una institución educativa, desarrollado con Java, Spring Boot, MySQL y Docker.</p>
-      <p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-24292f?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/buitragosandovalj964-del/DirectoryStaff">DirectoryStaff</a></h3>
-      <p>Aplicación en Java para la gestión de contactos y directorio de personal.</p>
-      <p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/buitragosandovalj964-del/Portafolio-campus-c3">Portafolio Campus C3</a></h3>
-      <p>Portafolio web frontend desarrollado con HTML5, CSS3 y JavaScript.</p>
-      <p><img src="https://img.shields.io/badge/HTML5-24292f?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-24292f?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white" /></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/Kicks3D">Kicks3D</a></h3>
+<p>Configurador interactivo 3D de productos (e-commerce 3D Full Stack): permite personalizar un producto en tiempo real cambiando colores, materiales y texturas.</p>
+<p><img src="https://img.shields.io/badge/Full_Stack-24292f?style=flat-square" /> <img src="https://img.shields.io/badge/3D-24292f?style=flat-square" /> <img src="https://img.shields.io/badge/E--commerce-24292f?style=flat-square" /></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/Sistema_Colegio_Little_Horizons">Sistema Colegio Little Horizons</a></h3>
+<p>Sistema ERP/académico para una institución educativa, desarrollado con Java, Spring Boot, MySQL y Docker.</p>
+<p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-24292f?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white" /></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/PULSO-Inteligencia_operativa">PULSO · Inteligencia operativa</a></h3>
+<p>Plataforma para pequeños negocios: punto de venta, inventario, clientes, gastos, dashboard, reportes y un asistente que responde con los datos reales del negocio.</p>
+<p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-24292f?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white" /></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/RESCATTO">RESCATTO</a></h3>
+<p>Marketplace que conecta negocios con excedentes de alimentos con personas y organizaciones que quieren aprovecharlos. Reserva con código, mapa y panel de métricas.</p>
+<p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-24292f?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white" /></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/CLIMALERTA">ClimaAlerta</a></h3>
+<p>Monitor global de riesgos naturales (sismos, incendios, tormentas y volcanes) sobre un globo 3D, con historial, alertas por zona y guías de seguridad con IA.</p>
+<p><img src="https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Three.js-24292f?style=flat-square&logo=threedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white" /></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/tienda-springboot-mysql">Tienda Spring Boot</a></h3>
+<p>API REST en capas para categorías, productos y pedidos, con login JWT por roles, bloqueo de cuenta tras 3 intentos y frontend en HTML, CSS y JS.</p>
+<p><img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-24292f?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-24292f?style=flat-square&logo=jsonwebtokens&logoColor=white" /></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/buitragosandovalj964-del/Portafolio_Web">Portafolio Web</a></h3>
+<p>Mi portafolio personal con proyectos y hoja de vida. <a href="https://buitragosandovalj964-del.github.io/Portafolio_Web/">Ver sitio publicado</a></p>
+<p><img src="https://img.shields.io/badge/HTML5-24292f?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-24292f?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Pages-24292f?style=flat-square&logo=githubpages&logoColor=white" /></p>
+</td>
+</tr>
 </table>
 
 ---
