@@ -92,6 +92,7 @@ Full Stack Developer de 18 años, estudiante de desarrollo de software en **Camp
 <div align="center">
 
 [![Correo](https://img.shields.io/badge/Correo-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:buitragosandovalj964@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292f?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastianbuitrago-dev)
 
 </div>
 
